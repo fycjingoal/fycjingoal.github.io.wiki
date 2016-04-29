@@ -74,3 +74,8 @@
     6、向用户索要邮件的eml地址，提交给技术进一步排查。如图：
 
 ![](<image/image2015-12-16-10-47-3.png>)
+
+ 
+
+( original internal wiki link:
+<http://wiki.eff.com:8090/pages/viewpage.action?pageId=18087938> )
