@@ -3,7 +3,7 @@
 
  
 
-（原始内容来自 https://web.jingoal.com/#memo~type=detail~id=1549157 并在此保持持续更新。请以此处为准）
+（原始内容来自 `https://web.jingoal.com/#memo~type=detail~id=1549157` 并在此保持持续更新。请以此处为准）
 
  
 
