@@ -81,5 +81,5 @@
 
  
 
-( original internal wiki link:
-<http://wiki.eff.com:8090/pages/viewpage.action?pageId=18087938> )
+( Original internal wiki link:
+`http://wiki.eff.com:8090/pages/viewpage.action?pageId=18087938` )
