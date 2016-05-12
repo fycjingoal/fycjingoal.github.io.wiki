@@ -81,5 +81,12 @@
 
  
 
-( Original internal wiki link:
-`http://wiki.eff.com:8090/pages/viewpage.action?pageId=18087938` )
+ 
+
+PS:
+
+Original internal wiki link:
+`http://wiki.eff.com:8090/pages/viewpage.action?pageId=18087938`
+
+Commonly seen SMTP exceptions:
+`http://wiki.eff.com:8090/pages/viewpage.action?pageId=23232930`
